@@ -1,0 +1,33 @@
+process_data_v2 is redundant ...(is not utilized in ther app )
+no validation for the input data 
+utilizing a for loop which is slow if the data range is extremly long 
+
+
+
+incident report 
+
+- What is missing or inadequate in the report? The critical service affected that the user complained about.
+
+- Rewrite it into a **proper incident report structure**
+
+
+
+- What engineering actions would you take after this incident? identity the root cause of the problem 
+
+
+
+
+## Task C — Architecture Review
+
+- What are the main risks in the architecture?
+- What would fail under high load?
+- What would you fix first?
+- How would you redesign this system for production?
+
+
+- What are the main risks in the architecture?
+the arcitecture does not specify the network layer/ structure where the services rely on e.g (VPN)
+
+- What would fail under high load? payment service 
+
+- What would you fix first?  the API gateway to have a load balancer  
