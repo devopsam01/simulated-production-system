@@ -1,0 +1,12 @@
+INFO Service started
+INFO Request received /process
+WARNING maybe slow idk
+INFO done in 1.2
+ERROR Error calling service-b
+INFO retrying request
+INFO done in 3.5
+WARNING timeout?
+INFO Request completed
+ERROR Random crash
+INFO Request received /process
+INFO done in 2.8

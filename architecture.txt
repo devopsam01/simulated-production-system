@@ -1,0 +1,10 @@
+[Client]
+   |
+   v
+[API Gateway]
+   |
+   v
+[Payment Service] ---------> [External Payment API]
+   |
+   v
+[Shared PostgreSQL DB]

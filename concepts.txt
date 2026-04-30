@@ -1,0 +1,157 @@
+Problems candidates should catch:
+
+duplication
+no tests
+inefficiency
+unclear naming
+no input validation
+
+**********************
+
+A strong senior will:
+
+Check logs before coding
+Notice:
+artificial delay in service-a
+O(n²) in service-b
+random crashes
+Talk about:
+retries / circuit breakers
+observability
+structured logging
+scaling strategy
+
+A weak one will:
+
+blame “network”
+tweak random code
+ignore metrics
+
+
+
+INTERVIEWER GUIDE (WHAT “GOOD” LOOKS LIKE)
+
+Task 1: Running System
+
+Strong candidate:
+
+Uses docker-compose up
+Tests endpoints
+Notices latency
+
+Task 2: Debugging
+
+Strong signals:
+
+Checks logs
+Isolates service B
+Identifies:
+random failure
+latency source
+
+Task 3: Nested Loop Analysis
+
+Expected:
+
+Time complexity: O(n²)
+Problem size: 800 → 640,000 operations
+
+Better solutions:
+
+Mathematical reduction
+Avoid full pairwise multiplication
+Parallelization
+
+Task 4: Reliability Improvements
+
+Strong candidate mentions:
+
+API Layer
+Timeouts
+Retries
+Circuit breaker
+Processing Service
+Fix algorithm
+Remove blocking calls
+Add proper error handling
+Observability
+Structured logs
+Prometheus + Grafana
+Tracing
+Infrastructure
+Autoscaling
+Queue (Celery + Redis)
+
+ 6. SCENARIO QUESTIONS (STANDARDIZED)
+Scenario 1: Latency Spike
+
+Prompt:
+
+Latency has increased by 300% in the last 20 minutes.
+
+Expected flow:
+
+Scope impact
+Check metrics
+Check recent deploys
+Delegate tasks
+Mitigate (rollback/scale)
+Plan RCA
+Scenario 2: Team Underperformance
+
+Look for:
+
+Root cause analysis
+Process improvement
+Coaching
+
+Reject:
+
+Blame culture
+Scenario 3: Scaling
+
+Expected order:
+
+App layer
+DB optimization
+Caching
+Scenario 4: CI/CD Failures
+
+Strong answer:
+
+Canary releases
+Feature flags
+Rollbacks
+Test enforcement
+
+
+
+
+
+Question 2a
+Core Issues
+ O(n²) complexity (nested loops)
+ Duplicate logic (process_data vs process_data_v2)
+ No input validation
+ Unclear function purpose / naming
+ Inefficient memory usage (large list growth)
+ Business logic duplication risk
+ No documentation/comments
+ Potential performance bottleneck at scale
+
+Question 2b
+Incidence report
+Summary
+Impact
+Timeline
+Root Cause (or hypothesis)
+Resolution
+Next Steps
+Example (condensed):
+
+Summary: System latency increased for ~2 hours
+Impact: ~30% of users experienced slow responses
+Timeline: 10:00 detected, 10:15 escalated, 11:00 mitigated
+Root Cause: Likely DB latency spike (needs confirmation)
+Resolution: Restarted services (temporary fix)
+Action Items: Add monitoring, DB metrics, alerts
