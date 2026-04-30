@@ -30,4 +30,5 @@ the arcitecture does not specify the network layer/ structure where the services
 
 - What would fail under high load? payment service 
 
+
 - What would you fix first?  the API gateway to have a load balancer  
