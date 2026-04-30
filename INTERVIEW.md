@@ -113,46 +113,6 @@ You are given:
 
 ---
 
-# QUESTION 3 — HIGH-LEVEL ARCHITECTURE DESIGN
-
-## Context
-
-Design a **reliable ERP system used by multiple companies (multi-tenant system)**.
-
-The system includes:
-- Payroll
-- Inventory
-- Procurement
-- Reporting
-
----
-
-## Tasks
-
-### 1. System Design
-Work through a high-level architecture for this ERP system.
-
----
-
-### 2. Components
-- What components/services would you create?
-- What responsibilities does each service have?
-
----
-
-### 3. System Interaction
-- How do these services interact?
-- Would you use sync or async communication? Why?
-
----
-
-### 4. Reliability & Scaling Considerations
-- How would you ensure scalability?
-- How would you handle failures between services?
-- How would you ensure data consistency across modules?
-
----
-
 # EVALUATION NOTES
 
 We are evaluating:
